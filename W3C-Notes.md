@@ -1,4 +1,5 @@
 - The W3C does not have an official JSON (or YAML) version of WCAG, so these files are each to meet a specific use case.
+   - Unofficial ones are located here https://github.com/w3c/wai-wcag-quickref/tree/gh-pages/_data
 - A draft may be available from the W3C, but no timeline is available
 - Current recommendation is to scrape the /TR page of the WCAG version of your choice and put the data into a format that works for us. @hidde created [this scraper](https://github.com/hidde/eleventy-wcag-reporter/blob/main/src/_data/scraper.md)
 - This may be the best way to pull in WCAG 2.0 AA requirements
