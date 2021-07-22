@@ -4,3 +4,4 @@
 - https://walrus.ai/blog/2019/11/typescript-cli/
 - https://dev.to/shadowtime2000/testing-command-line-tools-47bk
 - https://engineering.britebill.com/2018/10/30/end-to-end-testing-cli-apps-jest.html
+- https://typestrong.org/ts-node/
