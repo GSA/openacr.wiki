@@ -16,3 +16,7 @@
 - Can accept inputs with minimal processing, allowing people to use their understanding of the YAML structure to identify objects/arrays/keys, etc - this also implies the ability to easily drill into object structures and build nested loops.
 
 [Handlebars](https://handlebarsjs.com/) is probably the leading contender in terms of being established and familiar with a tight focus and fairly minimal dependencies - it appears to support nesting and loops also.
+
+### Handlebar useful links
+- https://handlebarsjs.com/guide/builtin-helpers.html#if
+- https://www.markdownguide.org/extended-syntax/
