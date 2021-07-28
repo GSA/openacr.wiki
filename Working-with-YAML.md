@@ -17,6 +17,6 @@
 
 [Handlebars](https://handlebarsjs.com/) is probably the leading contender in terms of being established and familiar with a tight focus and fairly minimal dependencies - it appears to support nesting and loops also.
 
-### Handlebar useful links
+### Templating useful links
 - https://handlebarsjs.com/guide/builtin-helpers.html#if
 - https://www.markdownguide.org/extended-syntax/
