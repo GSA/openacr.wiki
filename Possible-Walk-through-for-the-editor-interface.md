@@ -1,5 +1,7 @@
 # Main Menu
 
+**This is a draft of the OPAT editor based on the work of the [WCAG-EM Tool](https://www.w3.org/WAI/eval/report-tool/#!/)**
+
 Buttons for
   * New Report
   * Open
