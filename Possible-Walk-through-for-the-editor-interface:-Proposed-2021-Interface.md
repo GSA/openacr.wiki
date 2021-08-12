@@ -6,9 +6,9 @@ This is the OPAT Accessibility Conformance Report (ACR) Generator. It turns your
 
 ### Tips for using this tool
 
-*     Under “View Report”, you can download your report as HTML (web page) or as YAML (structured data).
-*     Any long text box will allow Markdown formatting, to add lists, links and code examples and more. 
-*     This tool does not automatically save the information that you enter. To save your data in a file locally on your computer, use Windows shortcut keys ctrl+s or Mac shortcut keys cmd+s to open the Save dialog. (Or the ‘Save’ link at the top of the page will open the Save Evaluation Report page and from there the 'Save data file locally to your computer' link will open the Save dialog.)
+  * Under “View Report”, you can download your report as HTML (web page) or as YAML (structured data).
+  * Any long text box will allow Markdown formatting, to add lists, links and code examples and more. 
+  * This tool does not automatically save the information that you enter. To save your data in a file locally on your computer, use Windows shortcut keys ctrl+s or Mac shortcut keys cmd+s to open the Save dialog. (Or the ‘Save’ link at the top of the page will open the Save Evaluation Report page and from there the 'Save data file locally to your computer' link will open the Save dialog.)
 
 ### About this tool
 
@@ -18,27 +18,27 @@ This tool is for experienced accessibility evaluators. You will need knowledge o
 
 ### How this tool works
 
-*     All functionality provided by this tool is now loaded. It runs locally in your web browser. You don’t need an Internet connection beyond this point. When you close your web browser window, any unsaved data is lost.
-*     All input is recorded as YAML data in the background (in your web browser, not on any server). You can download your report periodically as you work to avoid losing data if your web browser closes.
-*     There are many tools that will allow a clean transition between YAML and JSON, if you would like to convert it. 
-*     You can save partially-complete reports and work on them later. To reload a saved file, use the ‘Open’ link at the top and find the file that you previously saved.
+  * All functionality provided by this tool is now loaded. It runs locally in your web browser. You don’t need an Internet connection beyond this point. When you close your web browser window, any unsaved data is lost.
+  * All input is recorded as YAML data in the background (in your web browser, not on any server). You can download your report periodically as you work to avoid losing data if your web browser closes.
+  * There are many tools that will allow a clean transition between YAML and JSON, if you would like to convert it. 
+  * You can save partially-complete reports and work on them later. To reload a saved file, use the ‘Open’ link at the top and find the file that you previously saved.
 
 ## Define Scope
 
 Define the overall parameters and scope of the evaluation. Ideally, this is done with the person who commissioned the evaluation (who may or may not be the website owner), to ensure common expectations about the scope of the evaluation.
 
-*     OPAT Version: [Section 508, WCAG, EU, All]
-*     Requirements: [Web 2.0, 2.1, 2.2, Hardware, Software, Documentation]
-*     Product/service name:
-*     Product Description:
-*     Name of Product/Version:
-*     Date:
-*     Vendor name:
-*     Author name (optional):
-*     Related OPAT (optional):
-*     Legal disclaimer (optional):
-*     Notes:
-*     Evaluation Methods Used:
+  * OPAT Version: [Section 508, WCAG, EU, All]
+  * Requirements: [Web 2.0, 2.1, 2.2, Hardware, Software, Documentation]
+  * Product/service name:
+  * Product Description:
+  * Name of Product/Version:
+  * Date:
+  * Vendor name:
+  * Author name (optional):
+  * Related OPAT (optional):
+  * Legal disclaimer (optional):
+  * Notes:
+  * Evaluation Methods Used:
 
 
 ## WCAG Success Criteria, Level A, AA & AAA
@@ -57,5 +57,5 @@ Coming soon.
 
 ## ACR View
 
-- Download Report (YAML)
+  * Download Report (YAML)
 
