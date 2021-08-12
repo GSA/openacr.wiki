@@ -23,7 +23,7 @@ This tool is for experienced accessibility evaluators. You will need knowledge o
   * There are many tools that will allow a clean transition between YAML and JSON, if you would like to convert it. 
   * You can save partially-complete reports and work on them later. To reload a saved file, use the ‘Open’ link at the top and find the file that you previously saved.
 
-## Define Scope
+## 1. Define Scope
 
 Define the overall parameters and scope of the evaluation. Ideally, this is done with the person who commissioned the evaluation (who may or may not be the website owner), to ensure common expectations about the scope of the evaluation.
 
@@ -41,18 +41,18 @@ Define the overall parameters and scope of the evaluation. Ideally, this is done
   * Evaluation Methods Used:
 
 
-## WCAG Success Criteria, Level A, AA & AAA
+## 2. WCAG Success Criteria, Level A, AA & AAA
 
 Record the outcome from evaluating the website according to WCAG best practices. 
 
-## Section 508 Refresh
+## 3. Section 508 Refresh
 
 ### Chapter 3: Functional Performance Criteria (FPC)
 ### Chapter 4: Hardware
 ### Chapter 5: Software
 ### Chapter 6: Support Documentation and Services
 
-## European Union (EN 301 549)
+## 4. European Union (EN 301 549)
 Coming soon.
 
 ## ACR View
