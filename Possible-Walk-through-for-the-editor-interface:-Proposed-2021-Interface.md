@@ -1,4 +1,4 @@
-This is a draft of the OPAT editor based on the work of the [proposed new 2021 WCAG-EM design](https://wcag-em-report-tool-2021-redesign.netlify.app/evaluation/define-scope)
+This is a draft of the OPAT editor based on the work of the [proposed new 2021 WCAG-EM design](https://wcag-em-report-tool-2021-redesign.netlify.app/evaluation/define-scope). It is simpler and has less text.
 
 ## Overview
 
