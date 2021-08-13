@@ -45,6 +45,8 @@ Define the overall parameters and scope of the evaluation. Ideally, this is done
 
 ## 2. WCAG Success Criteria, Level A, AA & AAA
 
+![Screen shot of WCAG page](https://user-images.githubusercontent.com/116832/129374025-a3e30506-b6aa-4193-891d-dbc9faf5347d.png)
+
 Record the outcome from evaluating the website according to WCAG best practices. 
 
 ## 3. Section 508 Refresh
