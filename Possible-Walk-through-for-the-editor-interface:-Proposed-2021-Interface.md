@@ -1,5 +1,7 @@
 This is a draft of the OPAT editor based on the work of the [proposed new 2021 WCAG-EM design](https://wcag-em-report-tool-2021-redesign.netlify.app/evaluation/define-scope). It is simpler and has less text.
 
+![Proposed image based on this example.](https://user-images.githubusercontent.com/116832/129363860-acc16464-7f46-4e3b-a5cd-fca544631d95.png)
+
 ## Overview
 
 This is the OPAT Accessibility Conformance Report (ACR) Generator. It turns your accessibility evaluation findings into a machine readable report. The report produced is in a YAML format. 
