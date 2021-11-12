@@ -9,3 +9,5 @@ URL: https://www.npmjs.com/package/@opat/open-product-accessibility-template
 ## Resources
 
 * https://docs.npmjs.com/using-private-packages-in-a-ci-cd-workflow#create-and-check-in-a-project-specific-npmrc-file
+* https://docs.npmjs.com/creating-and-publishing-an-organization-scoped-package
+* https://www.npmjs.com/package/uswds
