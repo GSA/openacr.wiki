@@ -1,5 +1,9 @@
 URL: https://www.npmjs.com/package/@opat/open-product-accessibility-template
 
+## Organization
+
+The above package is under the organization https://www.npmjs.com/org/opat.
+
 ## Publish package manually
 
 1. Create a `.npmrc` file with contents `//registry.npmjs.org/:_authToken=${NPM_TOKEN}`.
