@@ -5,7 +5,7 @@
 Buttons for
   * New Report
   * Open
-    * Open ACR 
+    * OpenACR (note older files referred to this as OPAT) 
     * To reload a saved file, click the 'Find and select the data file' button and locate the JSON file that you previously saved.
     * Button: Find and select the data file
   * Save
