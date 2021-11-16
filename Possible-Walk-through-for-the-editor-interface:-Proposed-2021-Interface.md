@@ -1,10 +1,10 @@
-This is a draft of the OPAT editor based on the work of the [proposed new 2021 WCAG-EM design](https://wcag-em-report-tool-2021-redesign.netlify.app/evaluation/define-scope). It is simpler and has less text.
+This is a draft of the OpenACR editor (previously this was called the OPAT Editor) based on the work of the [proposed new 2021 WCAG-EM design](https://wcag-em-report-tool-2021-redesign.netlify.app/evaluation/define-scope). It is simpler and has less text.
 
 ![Proposed image based on this example.](https://user-images.githubusercontent.com/116832/129363860-acc16464-7f46-4e3b-a5cd-fca544631d95.png)
 
 ## Overview
 
-This is the OPAT Accessibility Conformance Report (ACR) Generator. It turns your accessibility evaluation findings into a machine readable report. The report produced is in a YAML format. 
+This is the OpenACR Generator. It turns your accessibility evaluation findings into a machine readable report. The report produced is in a YAML format. 
 
 ### Tips for using this tool
 
@@ -14,7 +14,7 @@ This is the OPAT Accessibility Conformance Report (ACR) Generator. It turns your
 
 ### About this tool
 
-The OPAT editor can be used to create a structured report of accessibility evaluation findings. It does not perform (automated) checks.
+The OpenACR editor can be used to create a structured report of accessibility evaluation findings. It does not perform (automated) checks.
 
 This tool is for experienced accessibility evaluators. You will need knowledge of Section 508, WCAG, accessible web design, assistive technologies, and how people with different disabilities use the Web.
 
@@ -29,7 +29,7 @@ This tool is for experienced accessibility evaluators. You will need knowledge o
 
 Define the overall parameters and scope of the evaluation. Ideally, this is done with the person who commissioned the evaluation (who may or may not be the website owner), to ensure common expectations about the scope of the evaluation.
 
-  * OPAT Version: [Section 508, WCAG, EU, All]
+  * OpenACR Version: [Section 508, WCAG, EU, All]
   * Requirements: [Web 2.0, 2.1, 2.2, Hardware, Software, Documentation]
   * Product/service name:
   * Product Description:
@@ -37,7 +37,7 @@ Define the overall parameters and scope of the evaluation. Ideally, this is done
   * Date:
   * Vendor name:
   * Author name (optional):
-  * Related OPAT (optional):
+  * Related OpenACR (optional):
   * Legal disclaimer (optional):
   * Notes:
   * Evaluation Methods Used:
