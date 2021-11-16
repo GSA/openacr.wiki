@@ -1,8 +1,8 @@
-URL: https://www.npmjs.com/package/@opat/open-product-accessibility-template
+URL: https://www.npmjs.com/package/@openacr/openacr
 
 ## Organization
 
-The above package is under the organization https://www.npmjs.com/org/opat.
+The above package is under the organization https://www.npmjs.com/org/openacr.
 
 ## Publish package manually
 
