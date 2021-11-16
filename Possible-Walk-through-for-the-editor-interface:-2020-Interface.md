@@ -1,6 +1,6 @@
 # Main Menu
 
-**This is a draft of the OPAT editor based on the work of the [WCAG-EM Tool](https://www.w3.org/WAI/eval/report-tool/#!/)**
+**This is a draft of the OpenACR editor based on the work of the [WCAG-EM Tool](https://www.w3.org/WAI/eval/report-tool/#!/)**
 
 Buttons for
   * New Report
@@ -29,7 +29,7 @@ When you are done entering your evaluation report information, you can download 
 ## 1. Start
 
 ### ACR Editor
-OPAT Accessibility Conformance Report (ACR) Generator
+OpenACR Accessibility Conformance Report (ACR) Generator
 
 #### What this tool does
 
@@ -55,7 +55,7 @@ This tool helps you generate a machine-readable ACR. It does not perform any acc
 
 Define the overall parameters and scope of the evaluation. Ideally, this is done with the person who commissioned the evaluation (who may or may not be the website owner), to ensure common expectations about the scope of the evaluation.
 
- * OPAT Version: [Section 508, WCAG, EU, All]
+ * OpenACR Version: [Section 508, WCAG, EU, All]
  * Requirements: [Web 2.0, 2.1, 2.2, Hardware, Software, Documentation]
  * Product/service name: 
  * Product Description: 
@@ -63,7 +63,7 @@ Define the overall parameters and scope of the evaluation. Ideally, this is done
  * Date: 
  * Vendor name: 
  * Author name (optional): 
- * Related OPAT (optional): 
+ * Related OpenACR (optional): 
  * Legal disclaimer (optional):
  * Notes: 
  * Evaluation Methods Used: 
@@ -95,7 +95,7 @@ Coming soon.
 ### Accessibility Conformance Report View
 
 Below is the evaluation report based on the input that you provided in previous steps. You can go back to previous steps now and change any of this information. You can download the evaluation data so that you can work on it later. (This is the same as the 'Save' functionality.)
-This report is intended to be downloaded. The Markdown and HTML versions of this report can be generated through the command line tools provided by the [OPAT GitHub project](https://github.com/GSA/open-product-accessibility-template). 
+This report is intended to be downloaded. The Markdown and HTML versions of this report can be generated through the command line tools provided by the [OpenACR GitHub project](https://github.com/GSA/OpenACR). 
 
 Save the evaluation data (YAML)
 
