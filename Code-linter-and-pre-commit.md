@@ -1,10 +1,12 @@
 ## Code linting
 
-We use prettier and eslint to keep the code clean and matching common standards for typescript and javascript. Caveat: since we are creating a new JSON scheme the typescript code does use 'any' for various function arguments. The configurations are located in:
+We use prettier and eslint to keep the code clean and matching common standards for typescript and javascript. The configurations are located in:
 * .eslintignore
 * .eslingrc
 * .prettierignore
 * .prettierrc.json
+
+**Caveat**: since we are creating a new JSON scheme the typescript code does use 'any' for various function arguments. 
 
 ## pre-commit
 
