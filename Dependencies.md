@@ -1,3 +1,22 @@
+## Node
+
+You need the latest version of [Node](https://nodejs.org/en/) and NPM installed. There are multiple ways to download NPM but recommendations are to [use NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
+
+### Install
+
+Clone the GitHub repository and cd into that directory.
+
+```bash
+git clone https://github.com/GSA/openacr.git
+cd openacr
+```
+
+Then install the dependencies with the following NPM command:
+
+```bash
+npm install
+```
+
 ## Code linting
 
 We use prettier and eslint to keep the code clean and matching common standards for typescript and javascript. The configurations are located in:
