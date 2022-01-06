@@ -17,7 +17,9 @@ Then install the dependencies with the following NPM command:
 npm install
 ```
 
-## Code linting
+## Source code management
+
+### Linting
 
 We use prettier and eslint to keep the code clean and matching common standards for typescript and javascript. The configurations are located in:
 * .eslintignore
@@ -27,7 +29,7 @@ We use prettier and eslint to keep the code clean and matching common standards 
 
 **Caveat**: since we are creating a new JSON scheme the typescript code does use 'any' for various function arguments. 
 
-## pre-commit
+### pre-commit
 
 We use [pre-commit](https://pre-commit.com/) to run some checks and cleanup when you make a commit:
 * Remove trailing whitespace.
