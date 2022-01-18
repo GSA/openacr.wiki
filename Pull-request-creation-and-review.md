@@ -44,6 +44,8 @@ As a reviewer, please [review the pull request](https://docs.github.com/en/pull-
 
 Pull requests require at least one approver and the actions to pass to be mergeable. We merge using 'Squash and merge' to keep our commit history small.
 
+Once the pull request is approved the assignee is in charge to merge the changes unless they are away or allow the team member to merge the changes.
+
 Feel free to enable auto merging so that when someone approves it, it will be merged right away.
 
 **Note**: Squashing and merging can cause conflicts if you have a lot of local branches so I recommend pull doing changes and rebasing local branches after every merge sooner rather than later.
