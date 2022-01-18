@@ -13,8 +13,9 @@ Create a pull request by pushing up your branch with changes to the repo and the
   * Enter a note about what the changes are. You can use the commit messages for this.
   * If QA instructions can be provided please provide step by step instructions. E.g. https://github.com/GSA/openacr-editor/pull/30
 * Click create the pull request.
+* Move the original issue to the 'Review' column or similarly applicable status.
 
-If you are working on a draft pull request skip adding reviewers till you are ready for review.
+If you are working on a draft pull request skip adding reviewers and moving the original issue to a review status till you are ready for review.
 
 ## Pull request automation
 
